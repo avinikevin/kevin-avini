@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avini Avini Kévin — Élève ingénieur en éco-matériaux</title>
+  <meta name="description" content="Portfolio de Avini Avini Kévin, élève ingénieur en éco-matériaux.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="entete">
+  <a href="#accueil" class="nom-court">AAK</a>
+  <button class="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <nav class="menu">
+    <a href="#apropos">À propos</a>
+    <a href="#competences">Compétences</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#galerie">Galerie</a>
+    <a href="#contact" class="menu-contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="accueil">
+  <div class="hero-texte">
+    <p class="badge">Élève ingénieur · Niveau 3</p>
+    <h1>Avini Avini<br>Kévin</h1>
+    <p class="titre">Élève ingénieur en éco-matériaux<br>Développeur fullstack</p>
+    <div class="actions">
+      <a href="#contact" class="bouton">Me contacter</a>
+      <a href="#parcours" class="bouton bouton-contour">Voir mon parcours</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <img class="debout" src="images/kevin-debout.png" alt="Kévin en tenue de chantier de l'ENSTMRE">
+  </div>
+</section>
+
+<section id="apropos" class="bloc">
+  <h2>À propos</h2>
+  <div class="deux-colonnes">
+    <p class="texte">Élève ingénieur en éco-matériaux, je m'intéresse à la valorisation des matériaux et à leur usage plus responsable dans la construction. J'aime transmettre ce que j'apprends : j'ai une expérience d'enseignement au lycée et à l'université.</p>
+    <img class="photo-rond" src="images/kevin-visage.jpg" alt="Portrait de Kévin">
+  </div>
+</section>
+
+<section id="competences" class="bloc fond-clair">
+  <h2>Compétences</h2>
+  <p class="sous">Survolez le cycle pour mettre en pause, cliquez sur une compétence pour en lire le palier</p>
+  <div class="cycle-wrap">
+    <div class="cycle" id="cycle">
+      <div class="cycle-centre" id="cycle-info">
+        <span class="palier" id="info-palier"></span>
+        <h3 id="info-nom"></h3>
+        <p id="info-texte"></p>
+      </div>
+      <div class="cycle-anneau" id="anneau"></div>
+    </div>
+  </div>
+</section>
+
+<section id="parcours" class="bloc">
+  <h2>Parcours</h2>
+  <ol class="frise">
+    <li>
+      <span class="annee">Niveau 3</span>
+      <h3>Élève ingénieur en éco-matériaux</h3>
+      <p>Département valorisation des matériaux, École supérieure de transformation des mines et des ressources énergétiques (ENSTMRE), Batouri.</p>
+    </li>
+    <li>
+      <span class="annee">Expérience</span>
+      <h3>Enseignement particulier</h3>
+      <p>Mathématiques, physique et chimie au niveau lycée, et enseignements universitaires (métrologie, mécanique des sols et des roches, algèbre, chimie minérale, mécanique des fluides, thermodynamique).</p>
+    </li>
+  </ol>
+</section>
+
+<section id="galerie" class="bloc fond-clair">
+  <h2>Galerie</h2>
+  <div class="diapo" id="diapo">
+    <div class="diapo-piste">
+      <img class="actif" src="images/kevin-uniforme.jpg" alt="Kévin en tenue de chantier">
+      <img src="images/kevin-visage.jpg" alt="Portrait de Kévin">
+    </div>
+    <button class="diapo-fleche gauche" aria-label="Image précédente">‹</button>
+    <button class="diapo-fleche droite" aria-label="Image suivante">›</button>
+    <div class="diapo-points"></div>
+  </div>
+</section>
+
+<section id="contact" class="bloc contact">
+  <h2>Contact</h2>
+  <p class="sous">Discutons de votre projet ou de votre stage</p>
+  <div class="contact-grille">
+    <div class="infos">
+      <p><strong>Email</strong><br><a href="mailto:avinikevin@gmail.com">avinikevin@gmail.com</a></p>
+      <p><strong>Téléphone</strong><br><a href="tel:+237686818532">686 81 85 32</a></p>
+      <p><strong>Lieu</strong><br>Batouri, Cameroun</p>
+    </div>
+    <form class="formulaire" name="contact" method="POST" action="merci.html" data-netlify="true" data-netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="contact">
+      <p class="piege" aria-hidden="true"><label>Ne pas remplir : <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <input type="text" name="nom" placeholder="Votre nom" required>
+      <input type="email" name="email" placeholder="Votre email" required>
+      <textarea name="message" rows="5" placeholder="Votre message" required></textarea>
+      <button type="submit" class="bouton">Envoyer</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>Avini Avini Kévin · Élève ingénieur en éco-matériaux</p>
+  <p>© 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
